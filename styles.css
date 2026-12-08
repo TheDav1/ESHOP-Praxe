@@ -15,6 +15,7 @@ img {
   max-width: 100%;
   height: auto;
   display: block;
+  border-radius: 4px;
 }
 
 .kontejner {
@@ -46,6 +47,7 @@ img {
 
 .menu {
   display: flex;
+  flex-wrap: wrap;
   gap: 20px;
 }
 
@@ -66,7 +68,7 @@ img {
 
 .levy-sloupec,
 .pravy-sloupec {
-  flex: 1;
+  flex: 1 1 300px;
 }
 
 .pravy-sloupec h1 {
@@ -131,6 +133,9 @@ input {
 
 .karta {
   flex: 1 1 250px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
   background-color: #ffffff;
   border: 1px solid #ddd;
   border-radius: 8px;
@@ -138,7 +143,7 @@ input {
 }
 
 .karta h3 {
-  margin: 10px 0 6px;
+  margin: 12px 0 6px;
 }
 
 .cena-mala {
@@ -152,6 +157,7 @@ input {
   padding: 8px 12px;
   border-radius: 4px;
   cursor: pointer;
+  width: fit-content;
 }
 
 .paticka {
@@ -166,6 +172,12 @@ input {
 @media (max-width: 768px) {
   .produkt-detail {
     flex-direction: column;
+    padding: 16px;
+    gap: 20px;
+  }
+
+  .karta {
+    flex: 1 1 100%;
   }
 
   select,
