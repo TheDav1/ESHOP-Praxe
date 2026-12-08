@@ -1,0 +1,176 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f6f8;
+  color: #222;
+  line-height: 1.5;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.kontejner {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.hlavicka {
+  background-color: #ffffff;
+  border-bottom: 1px solid #ddd;
+  padding: 16px 0;
+  margin-bottom: 24px;
+}
+
+.header-flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #1d4ed8;
+}
+
+.menu {
+  display: flex;
+  gap: 20px;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #222;
+  font-weight: bold;
+}
+
+.produkt-detail {
+  display: flex;
+  gap: 30px;
+  background-color: #ffffff;
+  padding: 24px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.levy-sloupec,
+.pravy-sloupec {
+  flex: 1;
+}
+
+.pravy-sloupec h1 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.cena {
+  font-size: 24px;
+  font-weight: bold;
+  color: #16a34a;
+  margin-bottom: 12px;
+}
+
+.formular {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.pole {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+select,
+input {
+  padding: 8px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  max-width: 260px;
+}
+
+.tlacitko {
+  background-color: #16a34a;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+  max-width: 260px;
+}
+
+.souvisejici {
+  margin-top: 32px;
+}
+
+.souvisejici h2 {
+  margin-bottom: 16px;
+}
+
+.karty-flex {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.karta {
+  flex: 1 1 250px;
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.karta h3 {
+  margin: 10px 0 6px;
+}
+
+.cena-mala {
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.tlacitko-mala {
+  background-color: #eee;
+  border: 1px solid #ccc;
+  padding: 8px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.paticka {
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+  background-color: #ffffff;
+  border-top: 1px solid #ddd;
+  color: #555;
+}
+
+@media (max-width: 768px) {
+  .produkt-detail {
+    flex-direction: column;
+  }
+
+  select,
+  input,
+  .tlacitko {
+    max-width: 100%;
+  }
+}
